@@ -19,4 +19,7 @@ That's all
 
 site : https://github.com/massgravel/Microsoft-Activation-Scripts
 
+with screen shots here >
+https://massgrave.dev/#how-to-activate-windows--office
+
 all windows original available at https://massgrave.dev/genuine-installation-media
