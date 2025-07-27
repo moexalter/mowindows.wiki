@@ -18,3 +18,5 @@ You will see the activation options. Choose the activation options highlighted i
 That's all
 
 site : https://github.com/massgravel/Microsoft-Activation-Scripts
+
+all windows original available at https://massgrave.dev/genuine-installation-media
